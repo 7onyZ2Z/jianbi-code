@@ -1,0 +1,6 @@
+{
+  "name": "ponytail",
+  "version": "5.4.0",
+  "description": "简笔 · 优先复用现有实现，选择满足要求的最小改动，保留边界校验和测试。",
+  "contextFileName": "AGENTS.md"
+}

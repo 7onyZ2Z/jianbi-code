@@ -1,0 +1,33 @@
+{
+  "hooks": [
+    "./hooks/claude-codex-hooks.json",
+    "./hooks/claude-band.json"
+  ],
+  "types": "./hooks/band/types.d.ts",
+  "userConfig": {
+    "ledger": {
+      "type": "boolean",
+      "title": "本地任务看板",
+      "description": "按回合把用量写到本机 ~/.config/ponytail/band/ 下的项目 CSV 文件。",
+      "default": false
+    },
+    "webhookUrl": {
+      "type": "string",
+      "title": "推送地址",
+      "description": "可选。每轮向此 HTTPS 地址推送任务统计。留空时不发送。",
+      "default": ""
+    },
+    "webhookToken": {
+      "type": "string",
+      "title": "推送凭据",
+      "sensitive": true,
+      "description": "可选。以 Bearer 凭据随请求发送，由系统钥匙串保存。"
+    },
+    "sendNames": {
+      "type": "boolean",
+      "title": "推送任务名",
+      "default": false,
+      "description": "默认不推送。开启后可能发送会话标题或首条提示的首行。"
+    }
+  }
+}

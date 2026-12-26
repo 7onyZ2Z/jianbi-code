@@ -1,0 +1,21 @@
+{
+  "name": "jianbi-zh",
+  "interface": {
+    "displayName": "简笔 · Ponytail"
+  },
+  "plugins": [
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/7onyZ2Z/jianbi-code.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

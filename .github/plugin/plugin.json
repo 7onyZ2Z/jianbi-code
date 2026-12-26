@@ -1,0 +1,21 @@
+{
+  "name": "ponytail",
+  "description": "简笔 · 优先复用现有实现，选择满足要求的最小改动，保留边界校验和测试。",
+  "version": "5.4.0",
+  "author": {
+    "name": "Dietrich Gebert",
+    "url": "https://github.com/DietrichGebert"
+  },
+  "homepage": "https://github.com/7onyZ2Z/jianbi-code",
+  "repository": "https://github.com/7onyZ2Z/jianbi-code",
+  "license": "MIT",
+  "keywords": [
+    "yagni",
+    "minimalism",
+    "code-review",
+    "productivity"
+  ],
+  "commands": "commands/",
+  "skills": "skills/",
+  "hooks": "hooks/copilot-hooks.json"
+}

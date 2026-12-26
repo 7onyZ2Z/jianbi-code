@@ -1,0 +1,40 @@
+{
+  "name": "ponytail",
+  "version": "5.4.0",
+  "description": "简笔 · 优先复用现有实现，选择满足要求的最小改动，保留边界校验和测试。",
+  "author": {
+    "name": "Dietrich Gebert",
+    "url": "https://github.com/DietrichGebert"
+  },
+  "homepage": "https://github.com/7onyZ2Z/jianbi-code",
+  "repository": "https://github.com/7onyZ2Z/jianbi-code",
+  "license": "MIT",
+  "keywords": [
+    "yagni",
+    "minimalism",
+    "code-review",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/claude-codex-hooks.json",
+  "interface": {
+    "displayName": "简笔 · Ponytail",
+    "shortDescription": "用更少的代码完成全部需求",
+    "longDescription": "简笔 · 优先复用现有实现，选择满足要求的最小改动，保留边界校验和测试。",
+    "developerName": "Dietrich Gebert",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions",
+      "Lifecycle hooks"
+    ],
+    "websiteURL": "https://github.com/7onyZ2Z/jianbi-code",
+    "defaultPrompt": [
+      "用简笔做这项改动。",
+      "检查当前差异中有哪些多余的设计。",
+      "找到最简单且正确的实现。"
+    ],
+    "brandColor": "#111111",
+    "composerIcon": "./assets/codex-icon.png",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "jianbi-zh",
+  "description": "简笔 · 优先复用现有实现，选择满足要求的最小改动，保留边界校验和测试。",
+  "owner": {
+    "name": "7onyZ2Z",
+    "url": "https://github.com/7onyZ2Z"
+  },
+  "plugins": [
+    {
+      "name": "ponytail",
+      "description": "简笔 · 优先复用现有实现，选择满足要求的最小改动，保留边界校验和测试。",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

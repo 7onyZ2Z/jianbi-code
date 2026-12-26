@@ -1,0 +1,23 @@
+name: ponytail
+version: 5.4.0
+description: 简笔为 Hermes 注入中文精简开发规则，提供技能和斜杠命令。
+author: Dietrich Gebert
+provides_hooks:
+  - pre_llm_call
+  - pre_gateway_dispatch
+provides_commands:
+  - ponytail
+  - ponytail-review
+  - ponytail-audit
+  - ponytail-debt
+  - ponytail-gain
+  - ponytail-help
+  - ponytail-task-to-pr
+provides_skills:
+  - ponytail
+  - ponytail-review
+  - ponytail-audit
+  - ponytail-debt
+  - ponytail-gain
+  - ponytail-help
+  - ponytail-task-to-pr

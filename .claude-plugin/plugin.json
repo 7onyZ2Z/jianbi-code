@@ -1,0 +1,12 @@
+{
+  "name": "ponytail",
+  "version": "5.4.0",
+  "description": "简笔 · 优先复用现有实现，选择满足要求的最小改动，保留边界校验和测试。",
+  "author": {
+    "name": "Dietrich Gebert",
+    "url": "https://github.com/DietrichGebert"
+  },
+  "hooks": "./hooks/claude-codex-hooks.json",
+  "homepage": "https://github.com/7onyZ2Z/jianbi-code",
+  "repository": "https://github.com/7onyZ2Z/jianbi-code"
+}
